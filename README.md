@@ -1,0 +1,1 @@
+I built a Complaint Management System in Node.js where regular users can raise complaints, and only admins have permission to access and manage them. On the backend, I implemented JWT authentication and role-based access control to keep the routes secure and separate user and admin permissions.
